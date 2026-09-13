@@ -1,0 +1,9 @@
+# Core Computer Vision & Deep Learning
+opencv-python>=4.8.0,<5.0.0
+numpy>=1.24.0
+
+# User Interface & Graphics
+customtkinter>=6.0.0
+darkdetect>=0.8.0
+packaging>=23.0
+Pillow>=10.0.0
